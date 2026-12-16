@@ -2,6 +2,11 @@
 
 A rule-based expert system built with **CLIPS** (`clipspy`) and a **Python (`tkinter` / `ttk`)** graphical interface that guides the user to a 3D printer recommendation.
 
+## Authors
+
+- Adam Marek (164182)
+- Kacper Żmuda (164016)
+
 ## Environment & Key Library Versions
 
 - **Python:** 3.12.16
