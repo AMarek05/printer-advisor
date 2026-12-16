@@ -1,0 +1,197 @@
+{
+  "ui": {
+    "window_title": "3D Printer Advisor",
+    "header_title": "3D Printer Recommendation System",
+    "header_subtitle": "Answer the questions below to find the right 3D printer for your needs.",
+    "step_label": "Question {step}",
+    "conclusion_badge": "Recommendation Ready",
+    "next_button": "Next",
+    "back_button": "Back",
+    "restart_button": "Start Over",
+    "selection_required_title": "Selection Required",
+    "selection_required_message": "Please select an option before continuing.",
+    "summary_heading": "Your Answers"
+  },
+  "questions": {
+    "ask-primary-goal": {
+      "text": "The thing I want the most is...",
+      "options": {
+        "ultra-high-print-quality": "Ultra High Print Quality",
+        "moddability": "Moddability",
+        "ease-of-use": "Ease of Use",
+        "big-build-volume": "Big Build Volume",
+        "portability": "Portability"
+      }
+    },
+    "ask-affordability": {
+      "text": "Do you also need affordability?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "ask-dual-extrusion": {
+      "text": "Do you need dual extrusion?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "ask-assembly-type": {
+      "text": "DIY kit or assembled machine?",
+      "options": {
+        "kit": "Kit",
+        "assembled": "Assembled"
+      }
+    },
+    "ask-volume-or-speed": {
+      "text": "Would you rather have more build volume or faster printing speeds?",
+      "options": {
+        "speed": "Speed",
+        "build-volume": "Build volume"
+      }
+    },
+    "ask-extra-build-volume": {
+      "text": "A little bit more build volume or a LOT more build volume?",
+      "options": {
+        "a-little-more": "A little more",
+        "a-lot-more": "A LOT more"
+      }
+    },
+    "ask-support-preference": {
+      "text": "Would you rather have better company support or better community support?",
+      "options": {
+        "community": "Community",
+        "company": "Company"
+      }
+    },
+    "ask-ease-or-volume": {
+      "text": "Would you rather have more ease of use or more build volume?",
+      "options": {
+        "ease-of-use": "Ease of use",
+        "build-volume": "Build volume"
+      }
+    },
+    "ask-open-source": {
+      "text": "Do you want an open source printer?",
+      "options": {
+        "yes": "Yes",
+        "no-or-dont-care": "No / I don't care"
+      }
+    },
+    "ask-dual-extruder": {
+      "text": "Do you need a dual extruder?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "ask-big-build-volume": {
+      "text": "Do you need a big build volume?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "ask-dual-extruder-big-build-volume": {
+      "text": "So then, just a dual extruder. Do you need a big build volume?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "ask-built-in-scanner": {
+      "text": "How does a built-in 3D scanner sound?",
+      "options": {
+        "cool": "Cool!",
+        "eh": "Eh."
+      }
+    },
+    "ask-opposed-to-makerbot": {
+      "text": "Are you opposed to the idea of having a MakerBot?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "ask-makerbot-clone": {
+      "text": "How about a MakerBot clone?",
+      "options": {
+        "thats-fine": "That's fine!",
+        "no-way": "No way!"
+      }
+    },
+    "ask-triple-extruder": {
+      "text": "How does a triple extruder sound?",
+      "options": {
+        "cool": "Cool",
+        "eh": "Eh"
+      }
+    },
+    "ask-build-volume-tier": {
+      "text": "Do you want big build volume, or REALLY BIG build volume?",
+      "options": {
+        "big": "Big",
+        "really-big": "REALLY BIG"
+      }
+    },
+    "ask-portability-level": {
+      "text": "What level of portable are we talking about...",
+      "options": {
+        "foldable-and-battery-operable": "Foldable and battery operable",
+        "lightweight-and-small": "Lightweight and small"
+      }
+    },
+    "ask-materials-or-portability": {
+      "text": "Would you rather have the ability to print more materials or have a more portable printer?",
+      "options": {
+        "more-materials": "More materials",
+        "portability": "Portability"
+      }
+    }
+  },
+  "conclusions": {
+    "conclusion-single": {
+      "heading": "Recommended 3D Printer",
+      "description": "Based on your answers, this printer best matches your preferences:"
+    },
+    "conclusion-multiple-build-volume-price": {
+      "heading": "Recommended 3D Printers",
+      "description": "Make your pick. These three have different build volumes and are priced respectively:"
+    }
+  },
+  "recommendations": {
+    "ultimaker-2": "Ultimaker2",
+    "deezmaker-bukobot-v2-duo": "Deezmaker Bukobot v2 Duo",
+    "deezmaker-bukobot-v2": "Deezmaker Bukobot v2",
+    "robo3d": "Robo3D",
+    "lulzbot-kittaz": "Lulzbot KITTAZ",
+    "lulzbot-taz-4": "Lulzbot TAZ 4",
+    "velleman-k8200": "Velleman K8200",
+    "rigidbot-big": "Rigidbot Big",
+    "rigidbot-regular": "Rigidbot Regular",
+    "printrbot-metal-plus": "Printrbot Metal Plus",
+    "dremel-ideabuilder": "Dremel Ideabuilder",
+    "solidoodle-4": "Solidoodle 4",
+    "solidoodle-workbench": "Solidoodle Workbench",
+    "solidoodle-workbench-apprentice": "Solidoodle Workbench Apprentice",
+    "xyzprinting-davinci-2-0": "XYZPrinting DaVinci 2.0",
+    "xyzprinting-davinci-1-0-aio": "XYZPrinting DaVinci 1.0 AiO",
+    "xyzprinting-davinci-1-0": "XYZPrinting DaVinci 1.0",
+    "makerbot-replicator-2": "Makerbot Replicator 2",
+    "flashforge-creator": "Flashforge Creator",
+    "seemecnc-orion-delta": "SeeMeCNC Orion Delta",
+    "airwolf-hdx": "Airwolf HDX",
+    "leapfrog-creatr": "Leapfrog Creatr",
+    "3d-systems-cubepro-trio": "3D Systems CubePro Trio",
+    "leapfrog-creatr-xl": "Leapfrog Creatr XL",
+    "leapfrog-creatr-hs": "Leapfrog Creatr HS",
+    "wanhao-duplicator-5": "Wanhao Duplicator 5",
+    "seemecnc-rostock-max-v2": "SeeMeCNC Rostock MAX v2",
+    "makerbot-replicator-z18": "Makerbot Replicator Z18",
+    "makerbot-replicator-mini": "MakerBot Replicator Mini",
+    "portabee-go": "Portabee GO",
+    "deezmaker-bukito": "Deezmaker Bukito",
+    "printrbot-simple-metal": "Printrbot Simple Metal"
+  }
+}
